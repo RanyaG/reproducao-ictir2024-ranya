@@ -47,7 +47,7 @@ As métricas comparadas foram **JSD** (divergência de Jensen–Shannon), **ROUG
 | `requirements.txt` | Dependências e versões registradas no ambiente utilizado. |
 | `resultados_ictir2024/experimentos.csv` | Resultados individuais das 200 rodadas, incluindo sementes. |
 | `resultados_ictir2024/tabela4_medias.csv` | Médias das métricas por combinação. |
-| `resultados_ictir2024/tabela5_kendall.csv` | Correlações entre os ranqueamentos. |
+| `resultados_ictir2024/tabela5_kendall.csv` | Correlações entre os ranqueamentos: colunas `*_tau` com desempate por identificador (valores do relatório) e `*_tau_b` sem desempate, apenas para comparação. |
 | `resultados_ictir2024/configuracao.json` | Configuração da execução. |
 | `resultados_ictir2024/validacao_rouge.json` | Registro dos testes da otimização do ROUGE-L. |
 | `resultados_ictir2024/controle_codigo_original_A4_U5.json` | Controle com 38 diálogos históricos × 500 sintéticos (19.000 pares). |
@@ -102,7 +102,7 @@ Antes de executar, confirme a presença de `ictir_2024_experimentation.ipynb` e 
 - **Sementes:** foram utilizadas sementes fixas, registradas em `experimentos.csv`; as sementes das execuções publicadas não foram especificadas pelos autores.
 - **JSD:** foi reconstruída a sequência de chamadas do notebook, pois a função original modifica uma das políticas recebidas durante o cálculo.
 - **ROUGE-L:** cálculos redundantes foram eliminados para melhorar o desempenho. A equivalência numérica foi confirmada em entradas de controle, incluindo uma comparação completa de **19.000 pares**, mas não foi demonstrada universalmente.
-- **Kendall:** as correlações foram calculadas a partir de ordenações completas dos simuladores, com desempate estável por identificador crescente.
+- **Kendall:** as correlações foram calculadas a partir de ordenações completas dos simuladores, com desempate estável por identificador crescente. Com o tau-b, que não desempata, os agentes A1–A3 não reproduziriam os valores publicados; por isso os dois cálculos estão registrados.
 - **Perfis U2/U3:** a Tabela 3 do artigo e o notebook apresentam uma divergência de identificação; foram mantidos os parâmetros do código disponibilizado pelos autores.
 
 ## Síntese dos resultados

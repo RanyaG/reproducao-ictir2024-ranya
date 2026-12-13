@@ -311,22 +311,37 @@ def consolidate(out: Path) -> None:
         recs = sorted(by_agent.get(agent, []), key=lambda r: r['simulador'])
         if len(recs) != 4:
             continue
-        # Valores positivos sempre sao melhores para calcular a correlacao
-        # de ORDENACOES, como descrito na Tabela 5 do artigo.
-        j = [-r['jsd'] for r in recs]
-        r = [r['rouge_media'] for r in recs]
-        d = [-r['dif_sucesso_media'] for r in recs]
+        # Ordenacao completa de cada metrica (posicao 1 = melhor simulador).
+        # Empates exatos sao resolvidos por identificador crescente (U1 < U5),
+        # convencao descrita no relatorio. O tau-b do SciPy, sem desempate,
+        # e registrado em colunas separadas apenas para comparacao.
+        def posicoes(valores, menor_melhor):
+            ordem = sorted(range(len(recs)), key=lambda i: (
+                valores[i] if menor_melhor else -valores[i],
+                int(recs[i]['simulador'][1:])))
+            pos = [0] * len(recs)
+            for p_, i in enumerate(ordem):
+                pos[i] = p_ + 1
+            return pos
+        jv = [r['jsd'] for r in recs]
+        rv = [r['rouge_media'] for r in recs]
+        dv = [round(r['dif_sucesso_media'], 12) for r in recs]
+        pj, pr, pd_ = posicoes(jv, True), posicoes(rv, False), posicoes(dv, True)
         tab5.append({
             'agente': agent,
-            'jsd_rouge_tau': kendalltau(j, r).statistic,
-            'jsd_avaliacao_tau': kendalltau(j, d).statistic,
-            'rouge_avaliacao_tau': kendalltau(r, d).statistic,
+            'jsd_rouge_tau': kendalltau(pj, pr).statistic,
+            'jsd_avaliacao_tau': kendalltau(pj, pd_).statistic,
+            'rouge_avaliacao_tau': kendalltau(pr, pd_).statistic,
+            'jsd_rouge_tau_b': kendalltau([-v for v in jv], rv).statistic,
+            'jsd_avaliacao_tau_b': kendalltau([-v for v in jv], [-v for v in dv]).statistic,
+            'rouge_avaliacao_tau_b': kendalltau(rv, [-v for v in dv]).statistic,
             'repeticoes_minimas': min(x['repeticoes'] for x in recs),
             'finalizado': all(x['repeticoes'] == NUM_RUNS for x in recs),
         })
     atomic_write_csv(out / 'tabela5_kendall.csv',
-                     ('agente','jsd_rouge_tau','jsd_avaliacao_tau',
-                      'rouge_avaliacao_tau','repeticoes_minimas','finalizado'), tab5)
+                     ('agente','jsd_rouge_tau','jsd_avaliacao_tau','rouge_avaliacao_tau',
+                      'jsd_rouge_tau_b','jsd_avaliacao_tau_b','rouge_avaliacao_tau_b',
+                      'repeticoes_minimas','finalizado'), tab5)
     completed = sum(1 for group in groups.values() if len(group) == NUM_RUNS)
     print(f'Progresso: {len(raw)}/200 repeticoes salvas, '
           f'{completed}/20 combinacoes completas.', flush=True)
