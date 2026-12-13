@@ -1,0 +1,170 @@
+{
+  "data_utc": "2026-11-26T06:25:05.981176+00:00",
+  "proposito": "Diagnosticar ordem e mutacoes internas de compute_jsd; nao alterar resultados",
+  "valores_publicados": "Tabela 4, Bernard e Balog ICTIR 2024",
+  "politicas_lidas_de": "notebook original dos autores",
+  "pares": [
+    {
+      "par": [
+        "U1",
+        "U2"
+      ],
+      "jsd_artigo": 0.211,
+      "isolado_u_v": 0.2110046069368514,
+      "isolado_v_u": 0.21100460693685172,
+      "sequencial_u_v": 0.2110046069368514,
+      "sequencial_v_u": 0.2110046069368514,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "isolado_v_u",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U1",
+        "U3"
+      ],
+      "jsd_artigo": 0.357,
+      "isolado_u_v": 0.35729210367466147,
+      "isolado_v_u": 0.22128158771011364,
+      "sequencial_u_v": 0.35729210367466147,
+      "sequencial_v_u": 0.35729210367466147,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U1",
+        "U4"
+      ],
+      "jsd_artigo": 0.543,
+      "isolado_u_v": 0.5428256900772479,
+      "isolado_v_u": 0.5198191390212499,
+      "sequencial_u_v": 0.5428256900772479,
+      "sequencial_v_u": 0.5428256900772479,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U1",
+        "U5"
+      ],
+      "jsd_artigo": 0.498,
+      "isolado_u_v": 0.49838170632824746,
+      "isolado_v_u": 0.49838170632824746,
+      "sequencial_u_v": 0.49838170632824746,
+      "sequencial_v_u": 0.49838170632824746,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "isolado_v_u",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U2",
+        "U3"
+      ],
+      "jsd_artigo": 0.412,
+      "isolado_u_v": 0.41174341412139914,
+      "isolado_v_u": 0.3604271898638248,
+      "sequencial_u_v": 0.41174341412139914,
+      "sequencial_v_u": 0.41174341412139914,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U2",
+        "U4"
+      ],
+      "jsd_artigo": 0.383,
+      "isolado_u_v": 0.3827773937279341,
+      "isolado_v_u": 0.30388182642697137,
+      "sequencial_u_v": 0.382777393727934,
+      "sequencial_v_u": 0.382777393727934,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U2",
+        "U5"
+      ],
+      "jsd_artigo": 0.494,
+      "isolado_u_v": 0.49380746068652975,
+      "isolado_v_u": 0.49380746068652975,
+      "sequencial_u_v": 0.49380746068652975,
+      "sequencial_v_u": 0.49380746068652975,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_u_v",
+        "isolado_v_u",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U3",
+        "U4"
+      ],
+      "jsd_artigo": 0.33,
+      "isolado_u_v": 0.4950520633877037,
+      "isolado_v_u": 0.39030314922920745,
+      "sequencial_u_v": 0.33003470871200613,
+      "sequencial_v_u": 0.33003470871200613,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U3",
+        "U5"
+      ],
+      "jsd_artigo": 0.52,
+      "isolado_u_v": 0.39331806394141733,
+      "isolado_v_u": 0.5203430938222454,
+      "sequencial_u_v": 0.5203430938222454,
+      "sequencial_v_u": 0.5203430938222454,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_v_u",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    },
+    {
+      "par": [
+        "U4",
+        "U5"
+      ],
+      "jsd_artigo": 0.554,
+      "isolado_u_v": 0.3854032309629848,
+      "isolado_v_u": 0.5542836891121932,
+      "sequencial_u_v": 0.5542836891121932,
+      "sequencial_v_u": 0.5542836891121932,
+      "formas_que_coincidem_com_artigo_3_casas": [
+        "isolado_v_u",
+        "sequencial_u_v",
+        "sequencial_v_u"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "notebook_sha256": "3c69238d9730f341cb89df8e0036ff96a502609975909d82781335a0ebb2bc19",
+  "repeticoes": 10,
+  "dialogos_por_comparacao": 500,
+  "semente_base": 20261126,
+  "observacao": "Notebook preservado; ROUGE-L otimizado com equivalencia validada; identificacao U2/U3 difere entre Tabela 3 e notebook."
+}

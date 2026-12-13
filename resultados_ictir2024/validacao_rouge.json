@@ -1,0 +1,65 @@
+{
+  "validado": true,
+  "origem": "Notebook e funcao compute_rouge_score dos autores",
+  "notebook_sha256": "3c69238d9730f341cb89df8e0036ff96a502609975909d82781335a0ebb2bc19",
+  "script_sha256": "0407b813eba64477784329ef4d129e4773d5a0512d72ee9abbfc884a7ec8bc6d",
+  "data_hora_utc": "2026-11-26T05:54:01.023013+00:00",
+  "python": "3.12.6",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "tolerancia_absoluta": 1e-12,
+  "ensaios": [
+    {
+      "agente": "A1",
+      "simulador": "U2",
+      "pares": 3000,
+      "original": 0.5206131475909204,
+      "otimizado": 0.5206131475909201,
+      "diferenca_absoluta": 2.220446049250313e-16,
+      "equivalente": true,
+      "tempo_original_s": 1.72998,
+      "tempo_otimizado_s": 0.0083
+    },
+    {
+      "agente": "A2",
+      "simulador": "U3",
+      "pares": 2500,
+      "original": 0.546141807788638,
+      "otimizado": 0.5461418077886375,
+      "diferenca_absoluta": 4.440892098500626e-16,
+      "equivalente": true,
+      "tempo_original_s": 0.41627,
+      "tempo_otimizado_s": 0.00308
+    },
+    {
+      "agente": "A4",
+      "simulador": "U5",
+      "pares": 950,
+      "original": 0.46354385964912376,
+      "otimizado": 0.46354385964912287,
+      "diferenca_absoluta": 8.881784197001252e-16,
+      "equivalente": true,
+      "tempo_original_s": 0.00733,
+      "tempo_otimizado_s": 0.00018
+    },
+    {
+      "agente": "A5",
+      "simulador": "U1",
+      "pares": 1575,
+      "original": 0.500578098972988,
+      "otimizado": 0.5005780989729883,
+      "diferenca_absoluta": 3.3306690738754696e-16,
+      "equivalente": true,
+      "tempo_original_s": 0.71326,
+      "tempo_otimizado_s": 0.00423
+    },
+    {
+      "agente": "artificial",
+      "simulador": "casos-limite",
+      "pares": 25,
+      "original": 0.41333333333333333,
+      "otimizado": 0.41333333333333333,
+      "diferenca_absoluta": 0.0,
+      "equivalente": true
+    }
+  ]
+}

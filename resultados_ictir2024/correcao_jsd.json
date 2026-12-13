@@ -1,0 +1,176 @@
+{
+  "data_hora_utc": "2026-11-26T16:39:15.747038+00:00",
+  "motivo": "JSD refeito na sequencia de itertools.product da celula 26 do notebook. A funcao compute_jsd altera a segunda politica in-place, gerando os dez valores publicados.",
+  "alterado_somente": [
+    "experimentos.csv: coluna jsd",
+    "tabela4_medias.csv: resumo",
+    "tabela5_kendall.csv: correlacoes"
+  ],
+  "inalterados": [
+    "dados originais",
+    "notebook original",
+    "semente",
+    "dialogos simulados",
+    "rouge_l",
+    "taxas de sucesso"
+  ],
+  "backup": "resultados_ictir2024\\backup_antes_jsd_sequencial_20261126T163915Z",
+  "notebook_sha256": "3c69238d9730f341cb89df8e0036ff96a502609975909d82781335a0ebb2bc19",
+  "registros": 80,
+  "combinacoes": [
+    {
+      "agente": "A4",
+      "simulador": "U1",
+      "jsd_anterior": [
+        0.5428256900772479
+      ],
+      "jsd_corrigido": 0.5428256900772479,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A4",
+      "simulador": "U2",
+      "jsd_anterior": [
+        0.3827773937279341
+      ],
+      "jsd_corrigido": 0.382777393727934,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A4",
+      "simulador": "U3",
+      "jsd_anterior": [
+        0.4950520633877037
+      ],
+      "jsd_corrigido": 0.33003470871200613,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A4",
+      "simulador": "U5",
+      "jsd_anterior": [
+        0.5542836891121932
+      ],
+      "jsd_corrigido": 0.5542836891121932,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A5",
+      "simulador": "U1",
+      "jsd_anterior": [
+        0.49838170632824746
+      ],
+      "jsd_corrigido": 0.49838170632824746,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A5",
+      "simulador": "U2",
+      "jsd_anterior": [
+        0.49380746068652975
+      ],
+      "jsd_corrigido": 0.49380746068652975,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A5",
+      "simulador": "U3",
+      "jsd_anterior": [
+        0.39331806394141733
+      ],
+      "jsd_corrigido": 0.5203430938222454,
+      "repeticoes": 10
+    },
+    {
+      "agente": "A5",
+      "simulador": "U4",
+      "jsd_anterior": [
+        0.3854032309629848
+      ],
+      "jsd_corrigido": 0.5542836891121932,
+      "repeticoes": 10
+    }
+  ],
+  "validacao_tabela4": [
+    {
+      "par": [
+        "U1",
+        "U2"
+      ],
+      "calculado": 0.2110046069368514,
+      "artigo": 0.211
+    },
+    {
+      "par": [
+        "U1",
+        "U3"
+      ],
+      "calculado": 0.35729210367466147,
+      "artigo": 0.357
+    },
+    {
+      "par": [
+        "U1",
+        "U4"
+      ],
+      "calculado": 0.5428256900772479,
+      "artigo": 0.543
+    },
+    {
+      "par": [
+        "U1",
+        "U5"
+      ],
+      "calculado": 0.49838170632824746,
+      "artigo": 0.498
+    },
+    {
+      "par": [
+        "U2",
+        "U3"
+      ],
+      "calculado": 0.41174341412139914,
+      "artigo": 0.412
+    },
+    {
+      "par": [
+        "U2",
+        "U4"
+      ],
+      "calculado": 0.382777393727934,
+      "artigo": 0.383
+    },
+    {
+      "par": [
+        "U2",
+        "U5"
+      ],
+      "calculado": 0.49380746068652975,
+      "artigo": 0.494
+    },
+    {
+      "par": [
+        "U3",
+        "U4"
+      ],
+      "calculado": 0.33003470871200613,
+      "artigo": 0.33
+    },
+    {
+      "par": [
+        "U3",
+        "U5"
+      ],
+      "calculado": 0.5203430938222454,
+      "artigo": 0.52
+    },
+    {
+      "par": [
+        "U4",
+        "U5"
+      ],
+      "calculado": 0.5542836891121932,
+      "artigo": 0.554
+    }
+  ]
+}

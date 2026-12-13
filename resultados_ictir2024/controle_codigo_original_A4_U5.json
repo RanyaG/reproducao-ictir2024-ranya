@@ -1,0 +1,20 @@
+{
+  "finalidade": "controle complementar de execução das funções dos autores; não substitui o notebook inteiro",
+  "data_utc": "2026-12-12T09:01:03.916071+00:00",
+  "notebook_original_sha256": "3c69238d9730f341cb89df8e0036ff96a502609975909d82781335a0ebb2bc19",
+  "agente": "A4",
+  "simulador": "U5",
+  "semente": 20261212,
+  "numero_dialogos_historicos": 38,
+  "numero_dialogos_gerados": 500,
+  "pares_rouge_original": 19000,
+  "rouge_l_original": 0.5001473684210552,
+  "rouge_l_otimizado": 0.5001473684210525,
+  "diferenca_absoluta": 2.7755575615628914e-15,
+  "equivalencia_verificada": true,
+  "taxa_sucesso_historica": 1.0,
+  "taxa_sucesso_sintetica": 1.0,
+  "tempo_original_segundos": 0.19896589999552816,
+  "tempo_otimizado_segundos": 0.0028750999917974696,
+  "nota": "Uma comparação completa usando as mesmas entradas; não implica reprodução exata das sementes dos autores."
+}
